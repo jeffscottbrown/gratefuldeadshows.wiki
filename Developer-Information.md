@@ -30,3 +30,30 @@ You may view the generated test coverage report.
 ```bash
 go tool cover -html=coverage.out
 ```
+
+#### Using Make To Run Tests
+
+There is a Makefile in the root of the project with several targets related
+running tests.
+
+Run all of the automated tests:
+
+```bash
+make test
+```
+
+Run all of the automated tests and verify that code coverage requirements
+have been met:
+
+```bash
+make check-coverage
+```
+
+Run all of the automated tests, generate a code coverage report, and 
+attempt to open the report in a browser:
+
+```bash
+make open
+```
+
+
