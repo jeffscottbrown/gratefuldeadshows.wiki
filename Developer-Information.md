@@ -15,7 +15,7 @@ When running the automated tests, optionally you may specify the output
 file to write code coverage results to.
 
 ```bash
-go test -coverprofile=./coverage.out ./...
+go test -coverpkg=./... -coverprofile=./coverage.out ./...
 ```
 
 You may verify that the code coverage satisfies the requirements configured
