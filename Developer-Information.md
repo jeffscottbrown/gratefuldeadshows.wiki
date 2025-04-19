@@ -2,8 +2,7 @@
 
 The following diagram illustrates the schema of the database:
 
-![Database Schema](schema.png)
-[[https://github.com/jeffscottbrown/gratefuldeadshows/blob/master/schema.png|alt=schema]]
+![Database Schema](https://github.com/jeffscottbrown/gratefuldeadshows/blob/main/schema.png)
 
 ## Automated Tests
 
