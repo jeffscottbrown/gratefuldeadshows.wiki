@@ -4,6 +4,9 @@ The following diagram illustrates the schema of the database:
 
 ![Database Schema](https://github.com/jeffscottbrown/gratefuldeadshows/blob/main/schema.png)
 
+The data provided in the application was sourced from 
+[github.com/jefmsmit/gdshowsdb](https://github.com/jefmsmit/gdshowsdb).
+
 ## Automated Tests
 
 ### Running The Tests
